@@ -2,7 +2,7 @@
 layout: post
 title: "9 apps I install first on a new Mac (mostly free)"
 subtitle: "The apps I set up on every new Mac. Most are free, with a line on why each one is worth it."
-tags: [Mac, macOS, Mac apps, Productivity]
+tags: [Mac, macOS, Mac apps, Productivity, Blog]
 comments: true
 permalink: /first-mac-apps-en/
 ---
