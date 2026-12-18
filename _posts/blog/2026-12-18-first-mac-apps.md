@@ -4,6 +4,7 @@ title: "맥북 사면 가장 먼저 까는 앱 9개 (무료 위주)"
 subtitle: "새 맥을 받으면 가장 먼저 설치하는 앱들입니다. 대부분 무료이고, 앱마다 왜 필요한지 적었습니다."
 tags: [Mac, 맥북, 맥 필수앱, macOS, 추천, Blog]
 comments: true
+image: /img/posts/first-mac-apps/thumb-ko.jpg
 permalink: /first-mac-apps/
 ---
 
