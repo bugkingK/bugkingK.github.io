@@ -105,3 +105,6 @@ exclude: [
 
 # Theme
 # version: v3.1.2
+
+# 글 날짜를 한국 시간으로 셈(없으면 UTC라서 오전 9시 전에 올린 글이 빠짐)
+timezone: Asia/Seoul
